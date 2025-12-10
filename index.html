@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biker Zone</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind + DaisyUI -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@4.12.24/dist/full.min.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "bike-primary": "blue",
+            },
+            fontFamily: {
+              montserrat: ["Outfit", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body class="font-montserrat">
+    <!-- Hero Background -->
+    <div
+      class="bg-cover bg-center min-h-screen"
+      style="background-image: url('images/others/hero_bg.png')"
+    >
+      <!-- Header -->
+      <header class="px-12 py-4">
+        <div class="navbar">
+          <div class="flex-1">
+            <div class="dropdown">
+              <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-5 w-5"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M4 6h16M4 12h8m-8 6h16"
+                  />
+                </svg>
+              </div>
+              <ul
+                tabindex="0"
+                class="menu menu-sm dropdown-content bg-base-100 rounded-box z-[1] mt-3 w-52 p-2 shadow text-white"
+              >
+                <li><a>Item 1</a></li>
+                <li>
+                  <a>Parent</a>
+                  <ul class="p-2">
+                    <li><a>Submenu 1</a></li>
+                    <li><a>Submenu 2</a></li>
+                  </ul>
+                </li>
+                <li><a>Item 3</a></li>
+              </ul>
+            </div>
+            <a class="btn btn-ghost text-3xl text-white">Go Ride</a>
+          </div>
+          <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal px-5 text-white">
+              <li><a>Home</a></li>
+              <li><a>About</a></li>
+              <li><a>News</a></li>
+              <li><a>Contact</a></li>
+            </ul>
+          </div>
+          <div class="flex-none gap-3">
+            <a class="btn btn-primary">Login</a>
+          </div>
+        </div>
+      </header>
+
+      <!-- Main Hero Content -->
+      <main>
+        <div class="hero min-h-screen">
+          <div class="hero-content flex-col lg:flex-row-reverse">
+            <div class="text-white">
+              <h1 class="w-1/2 text-5xl font-bold">
+                Keep Your Ride Safe At Every Time
+              </h1>
+              <p class="py-6 w-1/2">
+                Amet minim mollit non deserunt ullamco est sit aliqua dolor do
+                amet sint. Velit officia consequat duis enim velit mollit.
+                Exercitation veniam consequat sunt nostrud amet.
+              </p>
+              <button class="btn btn-primary">Get Started</button>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <section>
+      <section class="max-w-screen-xl mx-auto px-5 md:px-12 py-16">
+        <div class="text-center mb-12">
+          <h2 class="text-4xl md:text-5xl font-bold text-gray-800">
+            Featured Bikes In This Year
+          </h2>
+          <p class="text-bike-primary text-lg mt-5 font-bold">
+            Best bike collection
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="card bg-base-100 shadow-xl border border-gray-200">
+            <figure class="px-10 pt-10">
+              <img
+                src="./images/others/extrabike_2.png"
+                alt="Shoes"
+                class="rounded-xl"
+              />
+            </figure>
+            <div class="card-body items-center text-center">
+              <h2 class="card-title text-2xl font-semibold">Yamaha R15 V3</h2>
+            </div>
+          </div>
+
+          <div class="card bg-base-100 shadow-xl border border-gray-200">
+            <figure class="px-10 pt-10">
+              <img
+                src="./images/others/extrabike.png"
+                alt="Shoes"
+                class="rounded-xl"
+              />
+            </figure>
+            <div class="card-body items-center text-center">
+              <h2 class="card-title text-2xl font-semibold">Yamaha R15 V3</h2>
+            </div>
+          </div>
+
+          <div class="card bg-base-100 shadow-xl border border-gray-200">
+            <figure class="px-10 pt-10">
+              <img
+                src="./images/others/feature-bike.png"
+                alt="Shoes"
+                class="rounded-xl"
+              />
+            </figure>
+            <div class="card-body items-center text-center">
+              <h2 class="card-title text-2xl font-semibold">Yamaha R15 V3</h2>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- section 03 -->
+    <section id="news">
+      <section class="max-w-screen-xl mx-auto px-5 md:px-12 py-16">
+        <div class="text-center mb-12">
+          <h2 class="text-4xl md:text-5xl font-bold text-gray-800">
+            Latest News & Articles
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="card bg-base-100 shadow-xl border border-gray-200">
+            <figure class="px-10 pt-10">
+              <img
+                src="./images/others/latest1.png"
+                alt="Shoes"
+                class="rounded-xl"
+              />
+            </figure>
+            <div class="card-body">
+              <h2 class="card-title text-2xl font-semibold">Yamaha R15 V3</h2>
+              <p class="text-gray-600">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lacus,
+                fermentum amet faucibus sed id nisi lectus at.
+              </p>
+              <div class="card-actions">
+                <button
+                  class="btn hover:bg-bike-primary text-black hover:text-white"
+                >
+                  Read More
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card bg-base-100 shadow-xl border border-gray-200">
+            <figure class="px-10 pt-10">
+              <img
+                src="./images/others/latest2.png"
+                alt="Shoes"
+                class="rounded-xl"
+              />
+            </figure>
+            <div class="card-body">
+              <h2 class="card-title text-2xl font-semibold">
+                Motorcycles & Scooters
+              </h2>
+              <p class="text-gray-600">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lacus,
+                fermentum amet faucibus sed id nisi lectus at.
+              </p>
+              <div class="card-actions">
+                <button
+                  class="btn hover:bg-bike-primary text-black hover:text-white"
+                >
+                  Read More
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card bg-base-100 shadow-xl border border-gray-200">
+            <figure class="px-10 pt-10">
+              <img
+                src="./images/others/latest3.png"
+                alt="Shoes"
+                class="rounded-xl"
+              />
+            </figure>
+            <div class="card-body">
+              <h2 class="card-title text-2xl font-semibold">
+                2021 Honda CBR500R
+              </h2>
+              <p class="text-gray-600">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lacus,
+                fermentum amet faucibus sed id nisi lectus at.
+              </p>
+              <div class="card-actions">
+                <button
+                  class="btn hover:bg-bike-primary text-black hover:text-white"
+                >
+                  Read More
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section id="testimonials">
+      <section class="max-w-screen-xl mx-auto px-5 md:px-12 py-16">
+        <div class="text-center mb-12">
+          <h2 class="text-4xl md:text-5xl font-bold text-gray-800">
+            Happy
+            <span class="text-bike-primary">Clients says</span>
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div class="card bg-base-100 shadow-xl border border-gray-200">
+            <figure class="px-10 pt-10">
+              <img
+                class="object-cover h-[150px] w-[150px] rounded-xl"
+                src="./images/others/user-1.png"
+                alt="Shoes"
+              />
+            </figure>
+            <div class="card-body items-center text-center">
+              <p class="text-[#6C6C6C]">
+                Slate helps you see how many more days you need to work to reach
+                your financial goal for the month and year.
+              </p>
+              <div class="flex items-center py-4">
+                <img src="./images/others/icn bxs-star.png" alt="">
+                <img src="./images/others/icn bxs-star.png" alt="">
+                <img src="./images/others/icn bxs-star.png" alt="">
+                <img src="./images/others/icn bxs-star.png" alt="">
+                <img src="./images/others/icn bx-star.png" alt="">
+              </div>
+              <h4 class="text-bike-primary font-bold">Regina Miles</h4>
+              <h4 class="py-2">Banker</h4>
+            </div>
+          </div>
+
+          <!-- <div class="card bg-base-100 shadow-xl border border-gray-200">
+            <figure class="px-10 pt-10">
+              <img
+                src="./images/others/latest2.png"
+                alt="Shoes"
+                class="rounded-xl"
+              />
+            </figure>
+            <div class="card-body">
+              <h2 class="card-title text-2xl font-semibold">
+                Motorcycles & Scooters
+              </h2>
+              <p class="text-gray-600">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lacus,
+                fermentum amet faucibus sed id nisi lectus at.
+              </p>
+              <div class="card-actions">
+                <button
+                  class="btn hover:bg-bike-primary text-black hover:text-white"
+                >
+                  Read More
+                </button>
+              </div>
+            </div>
+          </div> -->
+
+          <!-- <div class="card bg-base-100 shadow-xl border border-gray-200">
+            <figure class="px-10 pt-10">
+              <img
+                src="./images/others/latest3.png"
+                alt="Shoes"
+                class="rounded-xl"
+              />
+            </figure>
+            <div class="card-body">
+              <h2 class="card-title text-2xl font-semibold">
+                2021 Honda CBR500R
+              </h2>
+              <p class="text-gray-600">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lacus,
+                fermentum amet faucibus sed id nisi lectus at.
+              </p>
+              <div class="card-actions">
+                <button
+                  class="btn hover:bg-bike-primary text-black hover:text-white"
+                >
+                  Read More
+                </button>
+              </div>
+            </div>
+          </div> -->
+
+        </div>
+      </section>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-6 text-center text-gray-600">
+      <!-- Add your footer content here -->
+    </footer>
+  </body>
+</html>
